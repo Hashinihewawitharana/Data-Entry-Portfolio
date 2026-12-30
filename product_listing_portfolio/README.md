@@ -4,7 +4,7 @@
 
 This project demonstrates product listing data entry and e-commerce product catalog management using Microsoft Excel. The dataset is organized into a structured spreadsheet containing product details, pricing, categories, stock quantities, and product status.
 
-The project also includes inventory summaries, category-wise stock analysis, data validation, and an inventory dashboard.
+The project also includes inventory summaries , category-wise stock analysis and  data validation.
 
 ## Project Objectives
 
@@ -12,7 +12,7 @@ The project also includes inventory summaries, category-wise stock analysis, dat
 - Maintain accurate and consistent product records.
 - Perform product data validation and quality checks.
 - Analyze inventory quantities by category.
-- Create a visual inventory dashboard.
+
 
 ## Tools Used
 
@@ -20,7 +20,6 @@ The project also includes inventory summaries, category-wise stock analysis, dat
 - Excel Data Validation
 - Excel Formulas
 - Conditional Formatting
-- Excel Charts
 - Excel Data Entry Form
 
 ## Workbook Features
@@ -28,7 +27,7 @@ The project also includes inventory summaries, category-wise stock analysis, dat
 ### 1. Product Catalog
 - Product ID
 - Product Name
-- Category and Subcategory
+- Main Category and Subcategory
 - Brand
 - Product Description
 - Regular Price and Sale Price
@@ -36,13 +35,12 @@ The project also includes inventory summaries, category-wise stock analysis, dat
 - SKU
 - Color and Size
 - Product Status
-- Image Filename
-- Source Reference
+
 
 ### 2. Category Summary
 - Main category-wise product count
 - Category-wise stock quantity
-- Inventory categorization
+
 
 ### 3. Inventory Summary
 - Total Products
@@ -50,16 +48,9 @@ The project also includes inventory summaries, category-wise stock analysis, dat
 - Active Products
 - Inactive Products
 - Out-of-Stock Products
-- Low-Stock Products
 
-### 4. Inventory Dashboard
-- Total Stock Value
-- Items in Stock
-- Low Stock Alerts
-- Out-of-Stock Indicators
-- Stock by Category Chart
 
-### 5. Data Validation and Quality Assurance
+### 4. Data Validation and Quality Assurance
 - Product ID uniqueness validation
 - SKU duplicate checking
 - Category dropdown validation
