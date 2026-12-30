@@ -1,6 +1,5 @@
 # Data-Entry-Portfolio
 
-# Data Entry Portfolio
 
 ## About This Portfolio
 
